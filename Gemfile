@@ -51,3 +51,5 @@ group :development, :test do
 
   gem "rswag"
 end
+
+gem 'bcrypt'
