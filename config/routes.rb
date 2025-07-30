@@ -13,6 +13,7 @@ Rails.application.routes.draw do
   namespace :api do
     namespace :v1 do
       post '/sign_up', to: 'authenticate#sign_up'
+      post '/login', to: 'authenticate#login'
     end
   end
 end
